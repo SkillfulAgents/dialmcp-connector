@@ -4,6 +4,8 @@
 
 <h1 align="center">DialMCP Connector</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-skillfulagents-dialmcp-connector-bdcdeff8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-skillfulagents-dialmcp-connector-bdcdeff8)
+
 <p align="center">
   <strong>Give your AI agent a phone.</strong><br>
   Open-source connector for <a href="https://dialmcp.com">DialMCP</a> — the hosted MCP server that lets AI agents place real phone calls from your own verified number.
